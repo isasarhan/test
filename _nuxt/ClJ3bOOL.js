@@ -1,0 +1,1 @@
+import{_ as r}from"./DEXToFF9.js";import{J as t,a0 as o,I as a}from"./DUrsYW-1.js";const n={};function s(e,c){return a(),t("div",null,[o(e.$slots,"default")])}const _=r(n,[["render",s]]);export{_ as default};
